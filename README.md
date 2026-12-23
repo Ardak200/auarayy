@@ -1,8 +1,8 @@
 # Ауа райы
 
 Погода в городах Казахстана и мира: сейчас, на 7 дней и рядом. Учебный SPA.
-**Сайт:** https://___.github.io/auarayy/
-![Главный экран Ауа райы](images/___.png)
+**Сайт:** https://ardak200.github.io/auarayy/
+![Главный экран Ауа райы](images/ardak200.github.io_auarayy_.png)
 
 ## Что умеет
 
